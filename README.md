@@ -30,6 +30,12 @@ Bank alert (email / SMS)
 
 > Alert wording differs between card/account/UPI variants and changes over time. The regexes ship with representative samples. Add a real (redacted) alert to `ParserTest` and adjust the parser if one doesn't match.
 
+## Run in the browser (no local setup)
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/shritej1808/expense-tracker)
+
+Click the badge. The Codespace generates a `.env` with random secrets, builds the stack and opens the UI. Sign in as `admin` with the password from `grep APP_PASSWORD .env` in the terminal. Codespaces sleep when idle, so for always-on alert polling deploy it to a small server instead (see below).
+
 ## Run locally
 
 ```bash

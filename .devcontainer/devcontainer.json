@@ -1,0 +1,9 @@
+{
+  "name": "expense-tracker",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": { "ghcr.io/devcontainers/features/docker-in-docker:2": {} },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "docker compose up -d --build",
+  "forwardPorts": [80],
+  "portsAttributes": { "80": { "label": "Expense Tracker", "onAutoForward": "openBrowser" } }
+}

@@ -1,0 +1,8 @@
+.env
+target/
+node_modules/
+dist/
+*.tfstate*
+.terraform/
+*.tfvars
+.idea/
